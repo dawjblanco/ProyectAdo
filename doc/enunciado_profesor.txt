@@ -1,1 +1,75 @@
-s
+# Creación de un nuevo proyecto con agentes IA
+
+Quiero desarrollar un nuevo proyecto utilizando OpenCode y un sistema de agentes IA especializados.
+
+Quiero que utilicemos la misma metodología de planificación y documentación que empleamos en mi proyecto DND.
+
+## 1. Idea del proyecto
+
+- Nombre provisional:
+- Tema del proyecto:
+- Descripción de la idea:
+- Problema que quiero resolver:
+
+## 2. Objetivo
+
+- ¿Para qué quiero desarrollar la aplicación?
+- ¿Quiénes serán sus usuarios?
+- ¿Qué utilidad tendrá?
+- ¿Es un proyecto académico, personal o profesional?
+
+## 3. Funcionalidades
+
+Quiero que analicemos las funcionalidades que podría tener el proyecto, diferenciando:
+
+- Funcionalidades imprescindibles para la primera versión.
+- Funcionalidades secundarias.
+- Funcionalidades futuras que permitan ampliar el proyecto.
+
+## 4. Tecnologías
+
+Quiero que estudiemos las tecnologías adecuadas para desarrollar el proyecto.
+
+No quiero que elijamos tecnologías precipitadamente. Primero quiero conocer las alternativas y sus ventajas e inconvenientes.
+
+## 5. Sistema de agentes
+
+Quiero utilizar agentes especializados mediante OpenCode.
+
+Como punto de partida, quiero estudiar una organización similar a DND:
+
+- Coordinator.
+- Frontend Developer.
+- Backend & Data Developer.
+- QA & Documentation.
+
+Quiero que analicemos si esta organización es adecuada para el nuevo proyecto.
+
+## 6. Metodología de trabajo
+
+Quiero trabajar paso a paso:
+
+1. Analizar y definir la idea.
+2. Diseñar la arquitectura técnica.
+3. Definir el modelo de datos.
+4. Crear el backlog.
+5. Diseñar los agentes y sus responsabilidades.
+6. Definir las normas de programación, comunicación, seguridad, pruebas y entregas.
+
+## 7. Documentación
+
+Quiero generar los documentos necesarios en Markdown, completos y preparados para incorporarlos al repositorio.
+
+Antes de redactar cada documento definitivo, quiero revisar y confirmar las decisiones correspondientes.
+
+## 8. Forma de trabajar
+
+- Explicaciones claras y detalladas.
+- No tomar decisiones importantes sin consultarme.
+- No avanzar a la siguiente fase hasta que confirme la anterior.
+- Evitar complejidad innecesaria.
+- Mantener coherencia entre todos los documentos.
+- Diseñar un sistema de agentes que reduzca el consumo de tokens.
+- Los agentes trabajadores se comunicarán exclusivamente mediante el Coordinator.
+
+Empecemos analizando la idea del proyecto. No redactes todavía los documentos definitivos.
