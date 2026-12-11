@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Boceto visual de Inicio convertido en una página de Categorías para ProyectADO.">
+    <title>Inicio · Categorías — Boceto ProyectADO</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="ProyectADO, ir a Inicio">
+          <span class="brand-mark" aria-hidden="true">P</span>
+          <span>ProyectADO</span>
+        </a>
+
+        <div class="header-tools">
+          <nav aria-label="Navegación principal">
+            <ul class="nav-list">
+              <li><a href="index.html" aria-current="page">Inicio</a></li>
+              <li><a href="catalogo.html">Catálogo</a></li>
+              <li><a href="popular.html">Popular</a></li>
+              <li><a href="registro.html">Registro</a></li>
+              <li><a href="perfil.html">Perfil</a></li>
+            </ul>
+          </nav>
+          <a class="header-user" href="perfil.html" aria-label="Ir al perfil ficticio de Lucía Marea">
+            <span class="header-avatar" aria-hidden="true">LM</span>
+            <span class="header-user-copy"><small>Usuario ficticio</small><strong>Lucía Marea</strong></span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="contenido" class="container">
+      <section class="category-hero" aria-labelledby="titulo-categorias">
+        <div class="category-hero-copy">
+          <p class="eyebrow">Inicio · Categorías</p>
+          <h1 id="titulo-categorias">Categorías</h1>
+          <p>Elige un tema y entra directamente en una conversación cercana a tus intereses.</p>
+        </div>
+
+        <div class="category-hero-stats" aria-label="Resumen de categorías">
+          <div><strong>4</strong><span>Categorías</span></div>
+          <div><strong>82</strong><span>Conversaciones</span></div>
+        </div>
+      </section>
+
+      <section class="category-section" aria-labelledby="titulo-explora">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Explora por tema</p>
+            <h2 id="titulo-explora">Elige por dónde empezar</h2>
+          </div>
+          <a class="text-link" href="popular.html">Ver populares <span aria-hidden="true">→</span></a>
+        </div>
+
+        <div class="category-grid">
+          <a class="category-card category-card-music" href="popular.html" aria-label="Ver conversaciones populares de Música">
+            <span class="category-icon" aria-hidden="true">♪</span>
+            <span class="category-copy"><strong>Música</strong><small>24 conversaciones</small></span>
+            <span class="category-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a class="category-card category-card-discovery" href="popular.html" aria-label="Ver conversaciones populares de Descubrimientos">
+            <span class="category-icon" aria-hidden="true">✦</span>
+            <span class="category-copy"><strong>Descubrimientos</strong><small>16 conversaciones</small></span>
+            <span class="category-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a class="category-card category-card-current" href="popular.html" aria-label="Ver conversaciones populares de Actualidad">
+            <span class="category-icon" aria-hidden="true">●</span>
+            <span class="category-copy"><strong>Actualidad</strong><small>11 conversaciones</small></span>
+            <span class="category-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a class="category-card category-card-general" href="popular.html" aria-label="Ver conversaciones populares de General">
+            <span class="category-icon" aria-hidden="true">#</span>
+            <span class="category-copy"><strong>General</strong><small>31 conversaciones</small></span>
+            <span class="category-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>Boceto visual estático · Inicio · Categorías</p>
+      </div>
+    </footer>
+  </body>
+</html>

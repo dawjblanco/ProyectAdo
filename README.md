@@ -49,6 +49,7 @@ No incluyas claves secretas de Supabase en el frontend.
 ## Estructura
 
 ```text
+bocetos/
 doc/
 public/
 src/
@@ -67,6 +68,15 @@ supabase/
 ├── migrations/
 └── tests/
 ```
+
+La carpeta `bocetos/` contiene diseños visuales estáticos de las vistas
+afectadas. Se abre directamente en el navegador mediante HTML y CSS,
+sin depender de React, Vite, instalaciones ni servicios externos.
+
+Antes de modificar `src/`, Frontend Developer debe crear o actualizar
+los bocetos necesarios y el usuario debe aprobarlos explícitamente.
+Los cambios menores que no alteren composición, jerarquía, navegación
+ni dirección visual pueden aplicarse sin boceto nuevo.
 
 La documentación técnica está disponible en la carpeta `doc/`.
 

@@ -1,1 +1,23 @@
-/* Personalizaciones de Bootstrap se añadirán aquí. */
+.btn {
+  border-radius: 0.45rem;
+  padding: 0.72rem 1.1rem;
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.035em;
+  transition:
+    background-color 160ms ease,
+    border-color 160ms ease,
+    color 160ms ease,
+    transform 160ms ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn:focus-visible,
+.nav-button:focus-visible,
+.brand:focus-visible {
+  outline: 3px solid #91d8ff;
+  outline-offset: 3px;
+}

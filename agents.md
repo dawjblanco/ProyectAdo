@@ -308,6 +308,23 @@ El agente debe:
 - Evitar dependencias adicionales sin aprobación.
 - Respetar el diseño aprobado de ProyectADO.
 
+### 5.6. Norma obligatoria de bocetos visuales
+
+Antes de modificar el frontend, Frontend Developer debe crear o actualizar bocetos visuales estáticos dentro de la carpeta raíz `bocetos/`.
+
+Los bocetos deben:
+
+- Representar todas las vistas afectadas por el cambio.
+- Permitir revisar el comportamiento responsive y la accesibilidad.
+- Mantenerse independientes de React, Vite, instalaciones y servicios externos.
+- Poder abrirse directamente en un navegador mediante HTML y CSS estático.
+
+Frontend Developer no podrá tocar `src/` hasta que el usuario haya aprobado explícitamente los bocetos. Coordinator deberá obtener esa aprobación antes de asignar la implementación del frontend.
+
+No se permite implementar una interfaz nueva ni rediseñar una vista sin un boceto aprobado. El frontend real solo se implementará después de la aprobación explícita del usuario.
+
+Los cambios menores de corrección pueden aplicarse sin crear un boceto nuevo únicamente cuando no alteren la composición, la jerarquía, la navegación ni la dirección visual. Cualquier cambio que pueda afectar esos aspectos requiere boceto actualizado y aprobación previa.
+
 ---
 
 ## 6. Agente Backend & Data Developer

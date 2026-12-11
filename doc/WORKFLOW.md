@@ -40,6 +40,7 @@ Responsable del desarrollo de la interfaz.
 
 Responsabilidades:
 
+- Crear o actualizar bocetos visuales estáticos en `bocetos/` antes de modificar `src/`.
 - Desarrollar componentes React.
 - Implementar las vistas de la aplicación.
 - Trabajar con JavaScript.
@@ -49,6 +50,8 @@ Responsabilidades:
 
 Restricciones:
 
+- No tocará `src/` hasta que el usuario apruebe explícitamente los bocetos afectados.
+- No implementará una interfaz nueva ni rediseñará una vista sin boceto aprobado.
 - No modificará la estructura de la base de datos por iniciativa propia.
 - No instalará dependencias sin aprobación.
 - No modificará archivos protegidos.
@@ -143,11 +146,30 @@ Coordinator identifica la tarea y comprueba sus dependencias.
 
 Coordinator entrega al trabajador las instrucciones necesarias.
 
-### Paso 3. Desarrollo
+### Paso 3. Boceto y aprobación
+
+Cuando la tarea afecte a la interfaz, Frontend Developer debe crear o actualizar bocetos visuales estáticos dentro de la carpeta raíz `bocetos/`.
+
+Los bocetos deben representar las vistas afectadas y permitir revisar:
+
+- Composición y jerarquía visual.
+- Navegación y dirección visual.
+- Comportamiento responsive.
+- Accesibilidad básica.
+
+Los bocetos deben ser HTML y CSS estático, sin depender de React, Vite, instalaciones ni servicios externos, y deben poder abrirse directamente en el navegador.
+
+Coordinator debe presentar los bocetos al usuario y obtener una aprobación explícita antes de continuar. El frontend real solo se implementará después de esa aprobación.
+
+Los cambios menores de corrección pueden aplicarse sin boceto nuevo únicamente si no alteran la composición, la jerarquía, la navegación ni la dirección visual. Si existe cualquier duda sobre esos aspectos, se deberá preparar un boceto actualizado y solicitar aprobación.
+
+### Paso 4. Desarrollo
 
 El trabajador realiza únicamente el trabajo asignado.
 
-### Paso 4. Informe
+En el caso de frontend, el desarrollo de `src/` comienza únicamente después del Paso 3.
+
+### Paso 5. Informe
 
 El trabajador devuelve un informe que incluya:
 
@@ -159,17 +181,17 @@ El trabajador devuelve un informe que incluya:
 - Problemas encontrados.
 - Tareas pendientes.
 
-### Paso 5. Revisión
+### Paso 6. Revisión
 
 Coordinator comprueba el informe y determina si necesita una revisión adicional.
 
-### Paso 6. QA
+### Paso 7. QA
 
 Cuando corresponda, QA revisará el resultado de forma independiente.
 
 Si encuentra errores, los comunicará a Coordinator para que se gestione su corrección.
 
-### Paso 7. Finalización
+### Paso 8. Finalización
 
 Coordinator comunica al usuario el resultado y actualiza el estado de la tarea en el backlog.
 
@@ -288,6 +310,9 @@ Los agentes no podrán ampliar el alcance del proyecto por iniciativa propia.
                   |
                   v
           ASIGNACIÓN A TRABAJADOR
+                  |
+                  v
+          BOCETO Y APROBACIÓN
                   |
                   v
               DESARROLLO

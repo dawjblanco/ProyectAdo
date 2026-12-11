@@ -12,6 +12,7 @@ La estructura mantiene el proyecto sencillo, separa la interfaz de los servicios
 
 ```text
 proyectAdo/
+├── bocetos/
 ├── doc/
 ├── public/
 ├── src/
@@ -59,7 +60,22 @@ Responsabilidades:
 
 Los documentos de esta carpeta deben mantenerse coherentes con la implementación real.
 
-### 3.2. `public/`
+### 3.2. `bocetos/`
+
+Contiene los bocetos visuales estáticos que sirven como referencia previa al desarrollo del frontend.
+
+Responsabilidades:
+
+- Representar las vistas afectadas antes de modificar `src/`.
+- Mostrar la composición, la jerarquía visual, la navegación y la dirección visual propuestas.
+- Permitir revisar el diseño en tamaños responsive y comprobar criterios básicos de accesibilidad.
+- Funcionar como HTML y CSS estático, sin depender de React, Vite, instalaciones ni servicios externos.
+
+Los bocetos se abren directamente en el navegador. No forman parte del frontend real y no sustituyen la implementación de `src/`.
+
+El usuario debe aprobar explícitamente los bocetos antes de que Frontend Developer pueda modificar `src/`. Los cambios menores de corrección pueden aplicarse sin boceto nuevo únicamente si no alteran la composición, la jerarquía, la navegación ni la dirección visual.
+
+### 3.3. `public/`
 
 Contiene recursos estáticos que se sirven directamente desde la raíz de la aplicación.
 
@@ -71,7 +87,7 @@ Ejemplos:
 
 Los recursos colocados aquí se pueden consultar desde una ruta como `/favicon.svg`.
 
-### 3.3. `src/`
+### 3.4. `src/`
 
 Contiene todo el código fuente de la aplicación React.
 
@@ -79,7 +95,7 @@ El archivo `src/main.jsx` inicia React, carga Bootstrap y los estilos globales, 
 
 El archivo `src/App.jsx` representa el componente principal de la aplicación.
 
-### 3.4. `src/components/`
+### 3.5. `src/components/`
 
 Contiene componentes reutilizables de React.
 
@@ -133,7 +149,7 @@ Componentes relacionados con perfiles de usuario:
 - Selector o vista del avatar.
 - Datos básicos del usuario.
 
-### 3.5. `src/pages/`
+### 3.6. `src/pages/`
 
 Contiene las vistas principales de la aplicación.
 
@@ -147,7 +163,7 @@ Cada página agrupa componentes y representa una pantalla completa:
 
 La navegación inicial se gestionará mediante el estado de React, tal como establece `ARCHITECTURE.md`.
 
-### 3.6. `src/services/`
+### 3.7. `src/services/`
 
 Contiene la configuración y las operaciones relacionadas con servicios externos.
 
@@ -164,7 +180,7 @@ Cuando existan operaciones de datos reutilizables, podrán añadirse aquí servi
 
 Esta carpeta no debe contener claves secretas ni información privada.
 
-### 3.7. `src/styles/`
+### 3.8. `src/styles/`
 
 Contiene los estilos de la aplicación.
 
@@ -188,7 +204,7 @@ Estilos generales de la aplicación:
 - Estilos básicos del documento.
 - Reglas comunes.
 
-### 3.8. `src/test/`
+### 3.9. `src/test/`
 
 Contiene la configuración compartida de las pruebas.
 
@@ -202,7 +218,7 @@ src/components/common/
 └── Button.test.jsx
 ```
 
-### 3.9. `src/utils/`
+### 3.10. `src/utils/`
 
 Contiene funciones auxiliares pequeñas y reutilizables.
 
@@ -215,7 +231,7 @@ Ejemplos:
 
 Las funciones de esta carpeta deben ser independientes de React cuando sea posible.
 
-### 3.10. `supabase/`
+### 3.11. `supabase/`
 
 Contiene archivos relacionados con la configuración y las pruebas de Supabase.
 
@@ -318,6 +334,7 @@ Ofrece una introducción rápida al proyecto, los comandos principales y la conf
 
 ## 6. Normas de organización
 
+- Los bocetos visuales se colocarán en `bocetos/` y deberán aprobarse antes de tocar `src/`.
 - Los componentes reutilizables se colocarán en `src/components/`.
 - Las vistas completas se colocarán en `src/pages/`.
 - Las operaciones con Supabase se colocarán en `src/services/`.

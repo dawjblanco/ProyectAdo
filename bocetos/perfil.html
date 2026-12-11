@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Boceto visual estático del perfil personal ficticio de ProyectADO.">
+    <title>Perfil personal — Boceto ProyectADO</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="ProyectADO, ir a Inicio">
+          <span class="brand-mark" aria-hidden="true">P</span>
+          <span>ProyectADO</span>
+        </a>
+
+        <div class="header-tools">
+          <nav aria-label="Navegación principal">
+            <ul class="nav-list">
+              <li><a href="index.html">Inicio</a></li>
+              <li><a href="catalogo.html">Catálogo</a></li>
+              <li><a href="popular.html">Popular</a></li>
+              <li><a href="registro.html">Registro</a></li>
+              <li><a href="perfil.html" aria-current="page">Perfil</a></li>
+            </ul>
+          </nav>
+          <a class="header-user" href="perfil.html" aria-label="Ir al perfil ficticio de Lucía Marea">
+            <span class="header-avatar" aria-hidden="true">LM</span>
+            <span class="header-user-copy"><small>Usuario ficticio</small><strong>Lucía Marea</strong></span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="contenido" class="container profile-page">
+      <section class="profile-hero" aria-labelledby="titulo-perfil">
+        <div class="profile-identidad">
+          <div class="avatar" aria-hidden="true">LM</div>
+          <div>
+            <p class="eyebrow">Perfil personal ficticio</p>
+            <h1 id="titulo-perfil">Lucía Marea</h1>
+            <p class="profile-username">@lucia_onda</p>
+            <p class="profile-description">
+              Oyente curiosa, coleccionista de hallazgos y fan de los álbumes que
+              cuentan historias.
+            </p>
+          </div>
+        </div>
+
+        <dl class="profile-stats" aria-label="Estadísticas visuales del perfil">
+          <div>
+            <dt>Hilos</dt>
+            <dd>4</dd>
+          </div>
+          <div>
+            <dt>Comentarios</dt>
+            <dd>18</dd>
+          </div>
+          <div>
+            <dt>Reacciones</dt>
+            <dd>126</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="profile-section" aria-labelledby="titulo-hilos">
+        <div class="section-heading compact-heading">
+          <div>
+            <p class="eyebrow">Actividad publicada</p>
+            <h2 id="titulo-hilos">Hilos creados</h2>
+          </div>
+          <span class="section-count">4 hilos ficticios</span>
+        </div>
+
+        <div class="profile-list">
+          <article class="profile-card">
+            <div>
+              <span class="tag">Descubrimientos</span>
+              <h3>La canción que cambió mi noche</h3>
+              <p>Una selección pequeña de temas para escuchar sin prisa.</p>
+            </div>
+            <div class="profile-card-meta">
+              <span>12 respuestas</span>
+              <a href="popular.html">Ver conversación <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="profile-card">
+            <div>
+              <span class="tag">Álbumes</span>
+              <h3>¿Qué disco merece otra escucha?</h3>
+              <p>Revisamos álbumes antiguos con una mirada nueva.</p>
+            </div>
+            <div class="profile-card-meta">
+              <span>8 respuestas</span>
+              <a href="popular.html">Ver conversación <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="profile-card">
+            <div>
+              <span class="tag">General</span>
+              <h3>Tu banda sonora de domingo</h3>
+              <p>Comparte tres canciones para acompañar el descanso.</p>
+            </div>
+            <div class="profile-card-meta">
+              <span>21 respuestas</span>
+              <a href="popular.html">Ver conversación <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="profile-section" aria-labelledby="titulo-comentarios">
+        <div class="section-heading compact-heading">
+          <div>
+            <p class="eyebrow">Participación reciente</p>
+            <h2 id="titulo-comentarios">Comentarios realizados</h2>
+          </div>
+          <span class="section-count">3 comentarios ficticios</span>
+        </div>
+
+        <div class="profile-list">
+          <article class="comment-card">
+            <div class="comment-context">
+              <span>En el hilo</span>
+              <strong>¿Qué estás escuchando ahora?</strong>
+            </div>
+            <p>
+              “El último tema de la lista tiene una energía increíble. Lo añadiría
+              a una ruta nocturna.”
+            </p>
+            <div class="comment-meta">
+              <span>hace 35 min</span>
+              <span>14 reacciones</span>
+            </div>
+          </article>
+
+          <article class="comment-card">
+            <div class="comment-context">
+              <span>En el hilo</span>
+              <strong>Una voz que deberías conocer</strong>
+            </div>
+            <p>
+              “Me gusta cómo cambia el ritmo en el estribillo. Tiene un punto muy
+              cinematográfico.”
+            </p>
+            <div class="comment-meta">
+              <span>ayer</span>
+              <span>9 reacciones</span>
+            </div>
+          </article>
+
+          <article class="comment-card">
+            <div class="comment-context">
+              <span>En el hilo</span>
+              <strong>La canción que nunca saltas</strong>
+            </div>
+            <p>
+              “Esa intro siempre consigue que vuelva al principio. Es una de esas
+              canciones que no envejecen.”
+            </p>
+            <div class="comment-meta">
+              <span>hace 3 días</span>
+              <span>22 reacciones</span>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>Boceto visual estático · Perfil personal</p>
+      </div>
+    </footer>
+  </body>
+</html>
